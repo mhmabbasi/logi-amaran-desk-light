@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+*.user
+*.lplug4
+mesh.json
+mesh-state.json
+config.json
+*.log

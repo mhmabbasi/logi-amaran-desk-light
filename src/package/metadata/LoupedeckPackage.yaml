@@ -1,0 +1,18 @@
+type: plugin4
+name: DeskLight
+displayName: Desk Light (amaran)
+description: On/off, brightness and colour temperature for amaran / Aputure Sidus-mesh lights from the Logitech MX Master 4 Actions Ring, directly over Bluetooth (no amaran app needed at runtime).
+pluginFileName: DeskLightPlugin.dll
+version: 0.1.0
+author: mhmabbasi
+copyright: Copyright (c) 2026 mhmabbasi
+homePageUrl: https://github.com/mhmabbasi/logi-amaran-desk-light
+supportPageUrl: https://github.com/mhmabbasi/logi-amaran-desk-light/issues
+pluginFolderWin: bin
+pluginFolderMac: bin
+supportedDevices:
+    - LoupedeckCtFamily
+pluginCapabilities: []
+minimumLoupedeckVersion: 6.0
+license: MIT
+licenseUrl: https://opensource.org/licenses/MIT
